@@ -1,0 +1,14 @@
+ {
+  "rule_id": ,
+  "rule_name": ,
+  "description": ,
+  "rule_type": "",
+  "rule_group": e",
+  "conditions": {
+    "cpt_source": "",
+    "invalid_cpt_dx_combination":
+  },
+  "expected_behavior": "",
+  "failure_message": "************",
+  "status_on_failure": "d"
+},
